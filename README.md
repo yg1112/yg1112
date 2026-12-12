@@ -1,6 +1,6 @@
 ### Hi, I'm Yukun 👋
 
-Professional overthinker, now with a place to externalize it.
+Tend to overthink sometimes. Some of it ends up here.
 
 Previously a data scientist. Now I build products, and data as a product.
 
