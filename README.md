@@ -39,4 +39,4 @@ M.S. Applied Statistics, University of Michigan · B.S. Applied Mathematics, Wuh
 
 #### 📫 Say hi
 
-[X @_yukungao](https://x.com/_yukungao) · [mintstorage.app](https://mintstorage.app)
+[LinkedIn](https://www.linkedin.com/in/yukungao/) · [X @_yukungao](https://x.com/_yukungao) · [mintstorage.app](https://mintstorage.app)
