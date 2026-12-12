@@ -8,5 +8,5 @@ Favorite kind of transfer learning: into everyday life.
 
 **Latest:**
 - **[Mint](https://mintstorage.app)**, smart disk and memory for your Mac and your AI agents.
-- **[Uncord](https://github.com/yg1112/uncord)**, a sharp desktop that fills your screen, for a Mac mini with no monitor
+- **[Uncord](https://github.com/yg1112/uncord)**, a sharp desktop that fills your screen, for a Mac mini with no monitor.
  
