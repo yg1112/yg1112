@@ -1,6 +1,6 @@
 ### Hi, I'm Yukun 👋
 
-Tend to overthink sometimes. Some of it ends up here.
+Curious about too many things. Some of them end up here.
 
 Previously a data scientist. Now I build products, and data as a product.
 
