@@ -4,7 +4,7 @@ Previously a data scientist. Now I build products, and data as a product.
 
 Curious about too many things. Some of them end up here.
 
-Favorite kind of transfer learning: algorithms into everyday life. I run my Instagram like a multi-armed bandit.
+Favorite kind of transfer learning: algorithms into everyday life. 
 
 **Latest:**
 - **[Mint](https://mintstorage.app)**, smart disk and memory for your Mac and your AI agents.
